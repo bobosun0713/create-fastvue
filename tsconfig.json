@@ -1,11 +1,11 @@
 {
   "compilerOptions": {
     "target": "ESNext",
-    "module": "ESNext",
+    "module": "preserve",
+    "moduleResolution": "bundler",
     "useDefineForClassFields": true,
 
     "lib": ["ESNext", "DOM"],
-    "moduleResolution": "Node",
 
     "strict": true,
     "sourceMap": false,
@@ -18,9 +18,8 @@
     "noImplicitReturns": true,
     "skipLibCheck": true,
 
-    "baseUrl": ".",
     "tsBuildInfoFile": "./.cache/tsconfig.tsbuildinfo"
   },
-  "include": ["./src", ".eslintrc.cjs", ".lintstagedrc.mjs", "build.config.ts"],
+  "include": ["./src", ".eslintrc.config.mjs", ".lintstagedrc.mjs", "build.config.ts"],
   "exclude": ["./src/template", "node_modules"]
 }

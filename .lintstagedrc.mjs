@@ -6,8 +6,8 @@ function mapFiles(filenames, { lint = true, ts = false } = {}) {
 
   if (files.length) {
     commands.unshift(`prettier --write ${files.join(" ")}`);
-    if (lint) commands.unshift(`pnpm lint ${files.join(" ")}`);
-    if (ts) commands.unshift("pnpm type-check");
+    if (lint) commands.unshift(`pnpm run lint ${files.join(" ")}`);
+    if (ts) commands.unshift("pnpm run type-check");
   }
 
   return commands;

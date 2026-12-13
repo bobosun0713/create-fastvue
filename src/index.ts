@@ -4,7 +4,7 @@ import process from "node:process";
 import { fileURLToPath, URL } from "node:url";
 
 import { cancel, confirm, intro, isCancel, log, outro, select, text } from "@clack/prompts";
-import spawn from "cross-spawn";
+import { spawnSync } from "cross-spawn";
 import color from "picocolors";
 
 import { create, createHuskyCommand, detectPackageManager, doneMessage, rewritePkgName } from "./utils";
@@ -57,7 +57,7 @@ function installDependencies(projectDir: string): void {
 
   log.info(`Using ${agent} to install dependencies...`);
 
-  const result = spawn.sync(agent, ["install"], {
+  const result = spawnSync(agent, ["install"], {
     cwd: projectDir,
     stdio: "inherit"
   });
@@ -85,7 +85,7 @@ function runDev(projectDir: string): void {
     bun: ["dev", "--open"]
   }[agent];
 
-  spawn.sync(agent, args, {
+  spawnSync(agent, args, {
     cwd: projectDir,
     stdio: "inherit"
   });
