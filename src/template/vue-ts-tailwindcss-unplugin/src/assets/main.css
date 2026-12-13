@@ -1,3 +1,5 @@
+@import "tailwindcss";
+
 /* color palette from <https://github.com/vuejs/theme> */
 :root {
   --vt-c-white: #ffffff;
@@ -100,10 +102,14 @@ ul {
   padding-left: 1.25rem;
 }
 
+a {
+  color: var(--color-text);
+}
+
 .router-link {
   margin-top: 1rem;
   font-weight: bold;
   display: block;
   text-align: center;
-  color: var(--vt-c-text-dark-2);
+  color: var(--color-text);
 }

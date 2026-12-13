@@ -26,10 +26,7 @@ function askTemplate(): Promise<string | symbol> {
       { label: "vue-js", value: "vue-js" },
       { label: "vue-ts", value: "vue-ts" },
       { label: "typescript-airbnb-tailwindcss", value: "typescript-airbnb-tailwindcss" },
-      {
-        label: "typescript-airbnb-unplugin-with-import-router",
-        value: "typescript-airbnb-unplugin-with-import-router"
-      }
+      { label: "vue-ts-tailwindcss-unplugin", value: "vue-ts-tailwindcss-unplugin" }
     ]
   });
 }

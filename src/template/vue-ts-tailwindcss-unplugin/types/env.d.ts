@@ -1,5 +1,5 @@
 /// <reference types="vite/client" />
-/// <reference types="unplugin-vue-router/client" />
+/// <reference types="vue-router/auto-routes" />
 
 // IntelliSense for TypeScript: https://vitejs.dev/guide/env-and-mode#intellisense-for-typescript
 interface ImportMetaEnv {
@@ -7,5 +7,5 @@ interface ImportMetaEnv {
 }
 
 interface ImportMeta {
-  readonly env: ImportMetaEnv
+  readonly env: ImportMetaEnv;
 }

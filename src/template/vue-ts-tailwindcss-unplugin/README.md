@@ -1,13 +1,13 @@
-# typescript-airbnb-unplugin-with-import-router
+# vue-ts-tailwindcss-unplugin-import-router
 
-This folder houses a starter template built with Vue 3, TypeScript, the Airbnb ESLint config, and Auto Import. Below is an overview of its structure and purpose.
+This folder contains a starter template built with Vue 3, TypeScript, ESLint, Tailwind CSS, and auto-import. Below is an overview of its structure and purpose.
 
 ## Folder Structure
 
 ```
 src/
 ├── components/    # Reusable Vue components
-├── views/         # Application views/pages
+├── pages/         # Application pages
 ├── stores/        # State management (Pinia)
 ├── router/        # Application routing
 ├── assets/        # Static assets (images, styles, etc.)
@@ -41,7 +41,7 @@ src/
 4. **Build for Production**:
 
    ```bash
-   pnpm build
+   pnpm run build
    ```
 
 ## Code Quality Tools
@@ -69,7 +69,7 @@ This template includes support for maintaining code quality using **ESLint**, **
 
   ```bash
   # Format all files
-  pnpm run format:all
+  pnpm run format:write
 
   # Or format a specific file
   pnpm run format path/to/your/file
