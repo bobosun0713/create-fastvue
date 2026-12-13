@@ -1,4 +1,4 @@
-# vanilla
+# vue-ts
 
 This folder contains a Vue 3 starter template for your project. Below is an overview of its structure and purpose.
 

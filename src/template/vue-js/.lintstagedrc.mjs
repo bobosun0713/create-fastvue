@@ -1,9 +1,9 @@
 function mapFiles(filenames, lint = true) {
   const commands = [];
-  const lintCheck = "pnpm lint";
+  const lintCheck = "pnpm run lint";
 
   if (filenames.length) {
-    commands.push("pnpm format");
+    commands.push("pnpm run format --write");
     if (lint) commands.unshift(lintCheck);
   }
 

@@ -23,7 +23,7 @@ function askTemplate(): Promise<string | symbol> {
   return select({
     message: "Choose a template:",
     options: [
-      { label: "vanilla", value: "vanilla" },
+      { label: "vue-js", value: "vue-js" },
       { label: "vanilla-airbnb", value: "vanilla-airbnb" },
       { label: "typescript-airbnb-tailwindcss", value: "typescript-airbnb-tailwindcss" },
       {
