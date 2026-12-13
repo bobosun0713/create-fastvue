@@ -2,6 +2,23 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.0.0](https://github.com/bobosun0713/create-fastvue/compare/v1.5.4...v2.0.0) (2026-12-13)
+
+### ⚠ BREAKING CHANGES
+
+* **template:** the "typescript-airbnb-tailwindcss" template option is
+  no longer available.
+* **template:** the "typescript-airbnb-unplugin-with-import-router" template option
+  is renamed to "vue-ts-tailwindcss-unplugin".
+* **template:** the "vanilla" template option is renamed to "vue-js".
+* **template:** the "vue-typescript" template option is renamed to "vue-ts",
+  and vanilla-airbnb is no longer offered in the CLI.
+
+* **template:** remove legacy airbnb templates ([58bb007](https://github.com/bobosun0713/create-fastvue/commit/58bb007273740d8953cff9b1845f0f5c456c7d39))
+* **template:** rename unplugin template to vue-ts-tailwindcss-unplugin ([7d63a64](https://github.com/bobosun0713/create-fastvue/commit/7d63a6452638a0f86b2e2adfc66d58bdb65c6bb1))
+* **template:** rename vanilla template to vue-js and upgrade deps ([59a355d](https://github.com/bobosun0713/create-fastvue/commit/59a355dbace705bdcca74852a485777e8e796409))
+* **template:** rename vue-typescript template to vue-ts and upgrade deps ([636384a](https://github.com/bobosun0713/create-fastvue/commit/636384a9793809fe09349b3a6e58c9120e5307dd))
+
 ## [1.5.4](https://github.com/bobosun0713/create-fastvue/compare/v1.5.3...v1.5.4) (2026-03-03)
 
 
