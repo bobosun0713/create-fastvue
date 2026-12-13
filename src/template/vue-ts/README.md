@@ -1,13 +1,13 @@
-# vue-typescript
+# vue-ts
 
-This folder contains a Vue 3 + TypeScript starter template for your project. Below is an overview of its structure and purpose.
+This folder contains a starter template built with Vue 3, TypeScript, ESLint, and auto-import. Below is an overview of its structure and purpose.
 
 ## Folder Structure
 
 ```
 src/
 ├── components/    # Reusable Vue components
-├── views/         # Application views/pages
+├── views/         # Application views
 ├── stores/        # State management (Pinia)
 ├── router/        # Application routing
 ├── assets/        # Static assets (images, styles, etc.)
@@ -69,7 +69,7 @@ This template includes support for maintaining code quality using **ESLint**, **
 
   ```bash
   # Format all files
-  pnpm run format:all
+  pnpm run format:write
 
   # Or format a specific file
   pnpm run format path/to/your/file

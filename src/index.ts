@@ -24,13 +24,12 @@ function askTemplate(): Promise<string | symbol> {
     message: "Choose a template:",
     options: [
       { label: "vue-js", value: "vue-js" },
-      { label: "vanilla-airbnb", value: "vanilla-airbnb" },
+      { label: "vue-ts", value: "vue-ts" },
       { label: "typescript-airbnb-tailwindcss", value: "typescript-airbnb-tailwindcss" },
       {
         label: "typescript-airbnb-unplugin-with-import-router",
         value: "typescript-airbnb-unplugin-with-import-router"
-      },
-      { label: "vue-typescript (ESLint v9)", value: "vue-typescript" }
+      }
     ]
   });
 }

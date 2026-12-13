@@ -1,20 +1,24 @@
 import eslintJs from "@eslint/js";
 import { defineConfigWithVueTs, vueTsConfigs } from "@vue/eslint-config-typescript";
+import { globalIgnores } from "eslint/config";
 import eslintConfigPrettier from "eslint-config-prettier";
-import { createTypeScriptImportResolver } from "eslint-import-resolver-typescript";
 import * as pluginImportX from "eslint-plugin-import-x";
 import simpleImportSort from "eslint-plugin-simple-import-sort";
 import pluginVue from "eslint-plugin-vue";
 
 export default defineConfigWithVueTs(
-  { name: "custom-ignores", ignores: ["node_modules", "dist", "public", ".cache"] },
+  globalIgnores(["**/dist/**", "**/public/**", ".cache/**"]),
 
   pluginImportX.flatConfigs.recommended,
   pluginImportX.flatConfigs.typescript,
   {
-    name: "custom-import-x",
+    plugins: {
+      "simple-import-sort": simpleImportSort
+    },
+    settings: {
+      "import-x/resolver-next": [pluginImportX.createNodeResolver()]
+    },
     rules: {
-      "import-x/first": "error",
       "import-x/newline-after-import": "error",
       "import-x/no-duplicates": "error",
 
@@ -23,24 +27,8 @@ export default defineConfigWithVueTs(
       "import-x/namespace": "off",
       "import-x/default": "off",
       "import-x/no-named-as-default-member": "off",
-      "import-x/no-unresolved": "off"
-    },
-    settings: {
-      "import-x/resolver-next": [
-        createTypeScriptImportResolver({
-          alwaysTryTypes: true,
-          project: ["./tsconfig.*.json"]
-        })
-      ]
-    }
-  },
+      "import-x/no-unresolved": "off",
 
-  {
-    name: "custom-simple-import-sort",
-    plugins: {
-      "simple-import-sort": simpleImportSort
-    },
-    rules: {
       "simple-import-sort/exports": "error",
       "simple-import-sort/imports": [
         "error",
@@ -63,7 +51,6 @@ export default defineConfigWithVueTs(
   vueTsConfigs.strictTypeChecked,
   vueTsConfigs.stylisticTypeChecked,
   {
-    name: "custom-vue-typescript-rules",
     rules: {
       "vue/multi-word-component-names": "off",
       "vue/no-reserved-component-names": "off",
@@ -87,7 +74,6 @@ export default defineConfigWithVueTs(
   },
 
   {
-    name: "custom-specific-rules",
     files: ["**/?(*.)*?([cm])js"],
     rules: {
       "@typescript-eslint/explicit-function-return-type": "off"

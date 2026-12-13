@@ -1,15 +1,14 @@
 {
   "extends": "./tsconfig.app.json",
-  "include": ["tests/**/*.{spec,test}.ts", "tests/**/*.ts"],
+  "include": ["tests/**/*.{spec,test}.ts", "tests/**/*.ts", "types/**/*.d.ts"],
   "compilerOptions": {
-    "incremental": true,
-    "lib": [],
     "types": ["node", "jsdom", "vitest/globals"],
-    "tsBuildInfoFile": "./.cache/tsconfig.vitest.tsbuildinfo",
 
     "paths": {
       "@/*": ["./src/*"],
       "@tests/*": ["./tests/*"]
-    }
+    },
+
+    "tsBuildInfoFile": "./.cache/tsconfig.vitest.tsbuildinfo"
   }
 }
