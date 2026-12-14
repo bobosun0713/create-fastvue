@@ -2,7 +2,7 @@
   "name": "create-fastvue",
   "version": "2.0.0",
   "type": "module",
-  "packageManager": "pnpm@10.34.5",
+  "packageManager": "pnpm@10.34.10",
   "license": "MIT",
   "author": "bobosun0713",
   "description": "Quickly set up the development environment for Vue.",
